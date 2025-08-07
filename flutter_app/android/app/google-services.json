@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "820070252444",
+    "project_id": "precisonagrifarm",
+    "storage_bucket": "precisonagrifarm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820070252444:android:25b50594cf464eb6d71259",
+        "android_client_info": {
+          "package_name": "com.precisionagri.precision_agri_farm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "820070252444-abcdefghijklmnop.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjt7nyqiihrifZt5F5zhvkqHQuKq_62e0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "820070252444-abcdefghijklmnop.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,2819 @@
+{
+  "@@locale": "en",
+  "appTitle": "Precision Agri Farm",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  
+  "welcomeBack": "Welcome Back",
+  "@welcomeBack": {
+    "description": "Welcome message on login page"
+  },
+  
+  "signInToAccount": "Sign in to your account",
+  "@signInToAccount": {
+    "description": "Subtitle on login page"
+  },
+  
+  "email": "Email",
+  "@email": {
+    "description": "Email field label"
+  },
+  
+  "password": "Password",
+  "@password": {
+    "description": "Password field label"
+  },
+  
+  "pleaseEnterEmail": "Please enter your email",
+  "@pleaseEnterEmail": {
+    "description": "Email validation message"
+  },
+  
+  "pleaseEnterValidEmail": "Please enter a valid email",
+  "@pleaseEnterValidEmail": {
+    "description": "Email format validation message"
+  },
+  
+  "pleaseEnterPassword": "Please enter your password",
+  "@pleaseEnterPassword": {
+    "description": "Password validation message"
+  },
+  
+  "passwordMinLength": "Password must be at least 6 characters",
+  "@passwordMinLength": {
+    "description": "Password length validation message"
+  },
+  
+  "signIn": "Sign In",
+  "@signIn": {
+    "description": "Sign in button text"
+  },
+  
+  "dontHaveAccount": "Don't have an account? ",
+  "@dontHaveAccount": {
+    "description": "Text before register link"
+  },
+  
+  "register": "Register",
+  "@register": {
+    "description": "Register link text"
+  },
+  "lightTheme": "Light Theme",
+  "@lightTheme": {
+    "description": "Light theme option"
+  },
+  "darkTheme": "Dark Theme",
+  "@darkTheme": {
+    "description": "Dark theme option"
+  },
+  "systemTheme": "System Default",
+  "@systemTheme": {
+    "description": "System theme option"
+  },
+  "tryDemoAccount": "Try Demo Account",
+  "@tryDemoAccount": {
+    "description": "Demo account button text"
+  },
+  
+  "loginFailed": "Login failed. Please check your credentials.",
+  "@loginFailed": {
+    "description": "Login error message"
+  },
+  
+  "error": "Error",
+  "@error": {
+    "description": "Error prefix"
+  },
+  
+  "dashboard": "Dashboard",
+  "@dashboard": {
+    "description": "Dashboard navigation label"
+  },
+  
+  "sensors": "Sensors",
+  "@sensors": {
+    "description": "Sensors navigation label"
+  },
+  
+  "analytics": "Analytics",
+  "@analytics": {
+    "description": "Analytics navigation label"
+  },
+  
+  "chatbot": "Chatbot",
+  "@chatbot": {
+    "description": "Chatbot navigation label"
+  },
+  
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile navigation label"
+  },
+  
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings navigation label"
+  },
+  
+  "loadSampleData": "Load Sample Data",
+  "@loadSampleData": {
+    "description": "Load sample data menu item"
+  },
+  
+  "weatherInsights": "Weather Insights",
+  "@weatherInsights": {
+    "description": "Weather insights page title"
+  },
+  
+  "fieldManagement": "Field Management",
+  "@fieldManagement": {
+    "description": "Field management page title"
+  },
+  
+  "fieldDetails": "Field Details",
+  "@fieldDetails": {
+    "description": "Field details page title"
+  },
+  
+  "fertilizerManagement": "Fertilizer Management",
+  "@fertilizerManagement": {
+    "description": "Fertilizer management page title"
+  },
+  
+  "sensorManagement": "Sensor Management",
+  "@sensorManagement": {
+    "description": "Sensor management page title"
+  },
+  
+  "addSensor": "Add Sensor",
+  "@addSensor": {
+    "description": "Add sensor button text"
+  },
+  
+  "addFertilizer": "Add Fertilizer",
+  "@addFertilizer": {
+    "description": "Add fertilizer button text"
+  },
+  
+  "addReport": "Add Report",
+  "@addReport": {
+    "description": "Add report button text"
+  },
+  
+  "reports": "Reports",
+  "@reports": {
+    "description": "Reports page title"
+  },
+  
+  "irrigationControl": "Irrigation Control",
+  "@irrigationControl": {
+    "description": "Irrigation control page title"
+  },
+  
+  "irrigationLog": "Irrigation Log:",
+  "@irrigationLog": {
+    "description": "Irrigation log label"
+  },
+  
+  "noIrrigationActivity": "No irrigation activity yet.",
+  "@noIrrigationActivity": {
+    "description": "No irrigation activity message"
+  },
+  
+  "noFertilizerRecords": "No fertilizer records yet.",
+  "@noFertilizerRecords": {
+    "description": "No fertilizer records message"
+  },
+  
+  "noReportsYet": "No reports yet.",
+  "@noReportsYet": {
+    "description": "No reports message"
+  },
+  
+  "amount": "Amount",
+  "@amount": {
+    "description": "Amount label"
+  },
+  
+  "more": "More",
+  "@more": {
+    "description": "More label"
+  },
+  
+  "temperature": "Temperature",
+  "@temperature": {
+    "description": "Temperature sensor type"
+  },
+  
+  "humidity": "Humidity",
+  "@humidity": {
+    "description": "Humidity sensor type"
+  },
+  
+  "soilMoisture": "Soil Moisture",
+  "@soilMoisture": {
+    "description": "Soil moisture sensor type"
+  },
+  
+  "area": "Area",
+  "@area": {
+    "description": "Area label"
+  },
+  
+  "location": "Location",
+  "@location": {
+    "description": "Location label"
+  },
+  
+  "startIrrigation": "Start Irrigation",
+  "@startIrrigation": {
+    "description": "Start irrigation quick action title"
+  },
+  
+  "activateIrrigationSystem": "Activate irrigation system",
+  "@activateIrrigationSystem": {
+    "description": "Start irrigation quick action subtitle"
+  },
+  
+  "checkSensors": "Check Sensors",
+  "@checkSensors": {
+    "description": "Check sensors quick action title"
+  },
+  
+  "viewSensorReadings": "View sensor readings",
+  "@viewSensorReadings": {
+    "description": "Check sensors quick action subtitle"
+  },
+  
+  "addField": "Add Field",
+  "@addField": {
+    "description": "Add field quick action title"
+  },
+  
+  "registerNewField": "Register new field",
+  "@registerNewField": {
+    "description": "Add field quick action subtitle"
+  },
+  
+  "weather": "Weather",
+  "@weather": {
+    "description": "Weather quick action title"
+  },
+  
+  "checkWeatherForecast": "Check weather forecast",
+  "@checkWeatherForecast": {
+    "description": "Weather quick action subtitle"
+  },
+  
+  "fertilizer": "Fertilizer",
+  "@fertilizer": {
+    "description": "Fertilizer quick action title"
+  },
+  
+  "manageFertilizer": "Manage fertilizer",
+  "@manageFertilizer": {
+    "description": "Fertilizer quick action subtitle"
+  },
+  
+  "reports": "Reports",
+  "@reports": {
+    "description": "Reports quick action title"
+  },
+  
+  "generateReports": "Generate reports",
+  "@generateReports": {
+    "description": "Reports quick action subtitle"
+  },
+  
+  "ph": "pH",
+  "@ph": {
+    "description": "pH sensor type"
+  },
+  
+  "npk": "NPK",
+  "@npk": {
+    "description": "NPK sensor type"
+  },
+  
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  
+  "add": "Add",
+  "@add": {
+    "description": "Add button text"
+  },
+  
+  "connect": "Connect",
+  "@connect": {
+    "description": "Connect button text"
+  },
+  
+  "disconnect": "Disconnect",
+  "@disconnect": {
+    "description": "Disconnect button text"
+  },
+  
+  "disconnectAll": "Disconnect All",
+  "@disconnectAll": {
+    "description": "Disconnect all button text"
+  },
+  
+  "connecting": "Connecting...",
+  "@connecting": {
+    "description": "Connecting status message"
+  },
+  
+  "connected": "Connected!",
+  "@connected": {
+    "description": "Connected status message"
+  },
+  
+  "great": "Great!",
+  "@great": {
+    "description": "Success message"
+  },
+  
+  "esp32SensorDevices": "ESP32 Sensor Devices",
+  "@esp32SensorDevices": {
+    "description": "ESP32 sensor devices title"
+  },
+  
+  "addManualSensor": "Add Manual Sensor",
+  "@addManualSensor": {
+    "description": "Add manual sensor title"
+  },
+  
+  "addEsp32Sensor": "Add ESP32 Sensor",
+  "@addEsp32Sensor": {
+    "description": "Add ESP32 sensor title"
+  },
+  
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button text"
+  },
+  
+  "view": "View",
+  "@view": {
+    "description": "View button text"
+  },
+  
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  
+  "changePassword": "Change Password",
+  "@changePassword": {
+    "description": "Change password title"
+  },
+  
+  "updateAccountPassword": "Update your account password",
+  "@updateAccountPassword": {
+    "description": "Change password subtitle"
+  },
+  
+  "deleteAccount": "Delete Account",
+  "@deleteAccount": {
+    "description": "Delete account title"
+  },
+  
+  "permanentlyDeleteAccount": "Permanently delete your account",
+  "@permanentlyDeleteAccount": {
+    "description": "Delete account subtitle"
+  },
+  
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout title"
+  },
+  
+  "signOutAccount": "Sign out of your account",
+  "@signOutAccount": {
+    "description": "Logout subtitle"
+  },
+  
+  "editProfileComingSoon": "Edit profile functionality coming soon!",
+  "@editProfileComingSoon": {
+    "description": "Edit profile coming soon message"
+  },
+  
+  "editProfilePictureComingSoon": "Edit profile picture functionality coming soon!",
+  "@editProfilePictureComingSoon": {
+    "description": "Edit profile picture coming soon message"
+  },
+  
+  "logoutConfirmation": "Are you sure you want to logout?",
+  "@logoutConfirmation": {
+    "description": "Logout confirmation message"
+  },
+  
+  "notificationSettings": "Notification Settings",
+  "@notificationSettings": {
+    "description": "Notification settings title"
+  },
+  
+  "notificationSettingsComingSoon": "Notification Settings - Coming Soon",
+  "@notificationSettingsComingSoon": {
+    "description": "Notification settings coming soon message"
+  },
+  
+  "securitySettings": "Security Settings",
+  "@securitySettings": {
+    "description": "Security settings title"
+  },
+  
+  "securitySettingsComingSoon": "Security Settings - Coming Soon",
+  "@securitySettingsComingSoon": {
+    "description": "Security settings coming soon message"
+  },
+  
+  "preferences": "Preferences",
+  "@preferences": {
+    "description": "Preferences title"
+  },
+  
+  "preferencesComingSoon": "Preferences - Coming Soon",
+  "@preferencesComingSoon": {
+    "description": "Preferences coming soon message"
+  },
+  
+  "helpSupport": "Help & Support",
+  "@helpSupport": {
+    "description": "Help and support title"
+  },
+  
+  "helpSupportComingSoon": "Help & Support - Coming Soon",
+  "@helpSupportComingSoon": {
+    "description": "Help and support coming soon message"
+  },
+  
+  "changePasswordComingSoon": "Change password functionality - Coming Soon",
+  "@changePasswordComingSoon": {
+    "description": "Change password coming soon message"
+  },
+  
+  "deleteAccountComingSoon": "Delete account functionality - Coming Soon",
+  "@deleteAccountComingSoon": {
+    "description": "Delete account coming soon message"
+  },
+  
+  "errorLoggingOut": "Error logging out. Please try again.",
+  "@errorLoggingOut": {
+    "description": "Error logging out message"
+  },
+  
+  "securitySettingsComingSoonDialog": "Security settings coming soon!",
+  "@securitySettingsComingSoonDialog": {
+    "description": "Security settings coming soon dialog message"
+  },
+  
+  "helpSupportComingSoonDialog": "Help & Support coming soon!",
+  "@helpSupportComingSoonDialog": {
+    "description": "Help and support coming soon dialog message"
+  },
+  
+  "aboutAgriSmart": "About AgriSmart",
+  "@aboutAgriSmart": {
+    "description": "About AgriSmart title"
+  },
+  
+  "version": "Version: 1.0.0",
+  "@version": {
+    "description": "Version text"
+  },
+  
+  "ok": "OK",
+  "@ok": {
+    "description": "OK button text"
+  },
+  
+  "language": "Language",
+  "@language": {
+    "description": "Language setting label"
+  },
+  
+  "theme": "Theme",
+  "@theme": {
+    "description": "Theme setting label"
+  },
+  
+  "english": "English",
+  "@english": {
+    "description": "English language name"
+  },
+  
+  "hindi": "हिंदी",
+  "@hindi": {
+    "description": "Hindi language name"
+  },
+  
+  "marathi": "मराठी",
+  "@marathi": {
+    "description": "Marathi language name"
+  },
+  
+  "chatbotTitle": "AI Assistant",
+  "@chatbotTitle": {
+    "description": "Chatbot page title"
+  },
+  
+  "clearChat": "Clear Chat",
+  "@clearChat": {
+    "description": "Clear chat menu item"
+  },
+  
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading message"
+  },
+  
+  "errorOccurred": "An error occurred",
+  "@errorOccurred": {
+    "description": "Generic error message"
+  },
+  
+  "noData": "No data available",
+  "@noData": {
+    "description": "No data message"
+  },
+  
+  "unknown": "Unknown",
+  "@unknown": {
+    "description": "Unknown value"
+  },
+  
+  "na": "N/A",
+  "@na": {
+    "description": "Not available"
+  },
+  
+  "close": "Close",
+  "@close": {
+    "description": "Close button text"
+  },
+  
+  "confirm": "Confirm",
+  "@confirm": {
+    "description": "Confirm button text"
+  },
+  
+  "errorScanningBluetooth": "Error scanning Bluetooth: {error}",
+  "@errorScanningBluetooth": {
+    "description": "Error scanning Bluetooth message",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  
+  "errorScanningWifi": "Error scanning WiFi: {error}",
+  "@errorScanningWifi": {
+    "description": "Error scanning WiFi message",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  
+  "connectedToDevice": "Connected to {deviceName}",
+  "@connectedToDevice": {
+    "description": "Connected to device message",
+    "placeholders": {
+      "deviceName": {
+        "type": "String",
+        "example": "ESP32 Sensor"
+      }
+    }
+  },
+  
+  "failedToConnectToDevice": "Failed to connect to {deviceName}",
+  "@failedToConnectToDevice": {
+    "description": "Failed to connect to device message",
+    "placeholders": {
+      "deviceName": {
+        "type": "String",
+        "example": "ESP32 Sensor"
+      }
+    }
+  },
+  
+  "errorConnecting": "Error connecting: {error}",
+  "@errorConnecting": {
+    "description": "Error connecting message",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Connection timeout"
+      }
+    }
+  },
+  
+  "connectedToSensor": "Connected to {sensorName}",
+  "@connectedToSensor": {
+    "description": "Connected to sensor message",
+    "placeholders": {
+      "sensorName": {
+        "type": "String",
+        "example": "Temperature Sensor"
+      }
+    }
+  },
+  
+  "failedToConnectToSensor": "Failed to connect to {sensorName}",
+  "@failedToConnectToSensor": {
+    "description": "Failed to connect to sensor message",
+    "placeholders": {
+      "sensorName": {
+        "type": "String",
+        "example": "Temperature Sensor"
+      }
+    }
+  },
+  
+  "disconnectedFromSensor": "Disconnected from sensor",
+  "@disconnectedFromSensor": {
+    "description": "Disconnected from sensor message"
+  },
+  
+  "errorDisconnecting": "Error disconnecting: {error}",
+  "@errorDisconnecting": {
+    "description": "Error disconnecting message",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Connection lost"
+      }
+    }
+  },
+  
+  "disconnectedFromAllSensors": "Disconnected from all sensors",
+  "@disconnectedFromAllSensors": {
+    "description": "Disconnected from all sensors message"
+  },
+  
+  "errorScanning": "Error scanning: {error}",
+  "@errorScanning": {
+    "description": "Error scanning message",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Permission denied"
+      }
+    }
+  },
+  
+  "connectingToDevice": "Connecting to {deviceName}...",
+  "@connectingToDevice": {
+    "description": "Connecting to device message",
+    "placeholders": {
+      "deviceName": {
+        "type": "String",
+        "example": "ESP32 Sensor"
+      }
+    }
+  },
+  
+  "successfullyConnectedToDevice": "Successfully connected to {deviceName}",
+  "@successfullyConnectedToDevice": {
+    "description": "Successfully connected to device message",
+    "placeholders": {
+      "deviceName": {
+        "type": "String",
+        "example": "ESP32 Sensor"
+      }
+    }
+  },
+  
+  "failedToConnectToDeviceError": "Failed to connect to {deviceName}",
+  "@failedToConnectToDeviceError": {
+    "description": "Failed to connect to device error message",
+    "placeholders": {
+      "deviceName": {
+        "type": "String",
+        "example": "ESP32 Sensor"
+      }
+    }
+  },
+  
+  "connectionError": "Connection error: {error}",
+  "@connectionError": {
+    "description": "Connection error message",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Connection timeout"
+      }
+    }
+  },
+  
+  "sensorTypeLocation": "{sensorType} • {location}",
+  "@sensorTypeLocation": {
+    "description": "Sensor type and location display",
+    "placeholders": {
+      "sensorType": {
+        "type": "String",
+        "example": "Temperature"
+      },
+      "location": {
+        "type": "String",
+        "example": "Field 1"
+      }
+    }
+  },
+  
+  "iotSensors": "IoT Sensors",
+  "@iotSensors": {
+    "description": "IoT sensors page title"
+  },
+  
+  "addManualSensor": "Add Manual Sensor",
+  "@addManualSensor": {
+    "description": "Add manual sensor title"
+  },
+  
+  "addEsp32Sensor": "Add ESP32 Sensor",
+  "@addEsp32Sensor": {
+    "description": "Add ESP32 sensor title"
+  },
+  
+  "esp32SensorDevices": "ESP32 Sensor Devices",
+  "@esp32SensorDevices": {
+    "description": "ESP32 sensor devices title"
+  },
+  
+  "adminDashboard": "Admin Dashboard",
+  "@adminDashboard": {
+    "description": "Admin dashboard title"
+  },
+  
+  "farmers": "Farmers",
+  "@farmers": {
+    "description": "Farmers navigation label"
+  },
+  
+  "agronomists": "Agronomists",
+  "@agronomists": {
+    "description": "Agronomists navigation label"
+  },
+  
+  "login": "Login",
+  "@login": {
+    "description": "Login button text"
+  },
+  
+  "agronomistDashboard": "Agronomist Dashboard",
+  "@agronomistDashboard": {
+    "description": "Agronomist dashboard title"
+  },
+  
+  "crops": "Crops",
+  "@crops": {
+    "description": "Crops navigation label"
+  },
+  
+  "irrigation": "Irrigation",
+  "@irrigation": {
+    "description": "Irrigation navigation label"
+  },
+  
+  "typeMessage": "Type a message...",
+  "@typeMessage": {
+    "description": "Chat input placeholder text"
+  },
+  
+  "clearChatConfirmation": "Are you sure you want to clear the chat?",
+  "@clearChatConfirmation": {
+    "description": "Clear chat confirmation message"
+  },
+  
+  "fields": "Fields",
+  "@fields": {
+    "description": "Fields navigation label"
+  },
+  
+  "ailnsights": "AI Insights",
+  "@ailnsights": {
+    "description": "AI insights navigation label"
+  },
+  
+  "farmLookingGreat": "Your farm is looking great!",
+  "@farmLookingGreat": {
+    "description": "Farm status message"
+  },
+  
+  "farmOverview": "Farm Overview",
+  "@farmOverview": {
+    "description": "Farm overview section title"
+  },
+  
+  "quickActions": "Quick Actions",
+  "@quickActions": {
+    "description": "Quick actions section title"
+  },
+  
+  "recentActivities": "Recent Activities",
+  "@recentActivities": {
+    "description": "Recent activities section title"
+  },
+  
+  "lightTheme": "Light Theme",
+  "@lightTheme": {
+    "description": "Light theme option"
+  },
+  
+  "darkTheme": "Dark Theme",
+  "@darkTheme": {
+    "description": "Dark theme option"
+  },
+  
+  "systemTheme": "System Default",
+  "@systemTheme": {
+    "description": "System theme option"
+  },
+  
+  "welcomeAdministrator": "Welcome, Administrator! Monitor all farm operations, manage users, and oversee system performance.",
+  "@welcomeAdministrator": {
+    "description": "Admin dashboard welcome message"
+  },
+  
+  "localFarmers": "Local Farmers",
+  "@localFarmers": {
+    "description": "Local farmers card title"
+  },
+  
+  "activeCrops": "Active Crops",
+  "@activeCrops": {
+    "description": "Active crops card title"
+  },
+  
+  "researchProjects": "Research Projects",
+  "@researchProjects": {
+    "description": "Research projects section title"
+  },
+  
+  "systemAlerts": "System Alerts",
+  "@systemAlerts": {
+    "description": "System alerts card title"
+  },
+  
+  "viewAll": "View All",
+  "@viewAll": {
+    "description": "View all button text"
+  },
+  
+  "aiRecommendation": "AI Recommendation",
+  "@aiRecommendation": {
+    "description": "AI recommendation navigation label"
+  },
+  
+  "managementSections": "Management Sections",
+  "@managementSections": {
+    "description": "Management sections title"
+  },
+  
+  "completed": "completed",
+  "@completed": {
+    "description": "Completed status text"
+  },
+  
+  "cropImprovement": "Crop Improvement",
+  "@cropImprovement": {
+    "description": "Crop improvement project type"
+  },
+  
+  "aiRecommendations": "AI Recommendations",
+  "@aiRecommendations": {
+    "description": "AI recommendations section title"
+  },
+  
+  "plantDiseaseDetection": "Plant Disease Detection",
+  "@plantDiseaseDetection": {
+    "description": "Plant disease detection feature title"
+  },
+  
+  "analyzePlantHealthUsingAi": "Analyze plant health using AI-powered image recognition",
+  "@analyzePlantHealthUsingAi": {
+    "description": "Plant disease detection description"
+  },
+  
+  "analyzePlant": "Analyze Plant",
+  "@analyzePlant": {
+    "description": "Analyze plant button text"
+  },
+  
+  "analyzing": "Analyzing...",
+  "@analyzing": {
+    "description": "Analyzing status message"
+  },
+  
+  "analyze": "Analyze",
+  "@analyze": {
+    "description": "Analyze button text"
+  },
+  
+  "selectImage": "Select Image",
+  "@selectImage": {
+    "description": "Select image button text"
+  },
+  
+  "changeImage": "Change Image",
+  "@changeImage": {
+    "description": "Change image button text"
+  },
+  
+  "recentDiseaseAnalysis": "Recent Disease Analysis",
+  "@recentDiseaseAnalysis": {
+    "description": "Recent disease analysis section title"
+  },
+  
+  "severity": "Severity",
+  "@severity": {
+    "description": "Disease severity label"
+  },
+  
+  "unknownTime": "Unknown time",
+  "@unknownTime": {
+    "description": "Unknown time message"
+  },
+  
+  "cropHealthMonitoring": "Crop Health Monitoring",
+  "@cropHealthMonitoring": {
+    "description": "Crop health monitoring recommendation title"
+  },
+  
+  "regularMonitoringCropHealth": "Regular monitoring of crop health can prevent disease outbreaks",
+  "@regularMonitoringCropHealth": {
+    "description": "Crop health monitoring description"
+  },
+  
+  "optimalIrrigation": "Optimal Irrigation",
+  "@optimalIrrigation": {
+    "description": "Optimal irrigation recommendation title"
+  },
+  
+  "adjustIrrigationBasedOnSoil": "Adjust irrigation based on soil moisture and weather conditions",
+  "@adjustIrrigationBasedOnSoil": {
+    "description": "Optimal irrigation description"
+  },
+  
+  "fertilizerManagement": "Fertilizer Management",
+  "@fertilizerManagement": {
+    "description": "Fertilizer management recommendation title"
+  },
+  
+  "useSoilTestingResults": "Use soil testing results to optimize fertilizer application",
+  "@useSoilTestingResults": {
+    "description": "Fertilizer management description"
+  },
+  
+  "gallery": "Gallery",
+  "@gallery": {
+    "description": "Gallery option for image selection"
+  },
+  
+  "confidence": "Confidence",
+  "@confidence": {
+    "description": "Confidence percentage label"
+  },
+  
+  "noRecentActivities": "No recent activities",
+  "@noRecentActivities": {
+    "description": "No recent activities message"
+  },
+  
+  "irrigationStarted": "Irrigation Started",
+  "@irrigationStarted": {
+    "description": "Irrigation started activity title"
+  },
+  
+  "fieldIrrigationSystemActivated": "Field A1 irrigation system activated",
+  "@fieldIrrigationSystemActivated": {
+    "description": "Field irrigation system activated description"
+  },
+  
+  "sensorAlert": "Sensor Alert",
+  "@sensorAlert": {
+    "description": "Sensor alert activity title"
+  },
+  
+  "soilMoistureLowInField": "Soil moisture low in Field B3",
+  "@soilMoistureLowInField": {
+    "description": "Soil moisture low alert description"
+  },
+  
+  "fertilizerApplied": "Fertilizer Applied",
+  "@fertilizerApplied": {
+    "description": "Fertilizer applied activity title"
+  },
+  
+  "npkFertilizerAppliedToField": "NPK fertilizer applied to Field C2",
+  "@npkFertilizerAppliedToField": {
+    "description": "NPK fertilizer applied description"
+  },
+  
+  "weatherUpdate": "Weather Update",
+  "@weatherUpdate": {
+    "description": "Weather update activity title"
+  },
+  
+  "rainExpectedInNextHours": "Rain expected in next 2 hours",
+  "@rainExpectedInNextHours": {
+    "description": "Rain expected description"
+  },
+  
+  "cropHealthCheck": "Crop Health Check",
+  "@cropHealthCheck": {
+    "description": "Crop health check activity title"
+  },
+  
+  "routineHealthCheckCompleted": "Routine health check completed",
+  "@routineHealthCheckCompleted": {
+    "description": "Routine health check completed description"
+  },
+  
+  "minutesAgo": "{minutes} min ago",
+  "@minutesAgo": {
+    "description": "Minutes ago time format",
+    "placeholders": {
+      "minutes": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  
+  "hoursAgo": "{hours} hour ago",
+  "@hoursAgo": {
+    "description": "Hour ago time format",
+    "placeholders": {
+      "hours": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  
+  "hoursAgoPlural": "{hours} hours ago",
+  "@hoursAgoPlural": {
+    "description": "Hours ago time format",
+    "placeholders": {
+      "hours": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  
+  "justNow": "Just now",
+  "@justNow": {
+    "description": "Just now time format"
+  },
+  
+  "activity": "Activity",
+  "@activity": {
+    "description": "Generic activity label"
+  },
+  
+  "farmOverview": "Farm Overview",
+  "@farmOverview": {
+    "description": "Farm overview section title"
+  },
+  
+  "activeFields": "Active Fields",
+  "@activeFields": {
+    "description": "Active fields label"
+  },
+  
+  "totalAreaHectares": "Total Area hectares",
+  "@totalAreaHectares": {
+    "description": "Total area in hectares label"
+  },
+  
+  "onlineSensors": "Online Sensors",
+  "@onlineSensors": {
+    "description": "Online sensors label"
+  },
+  
+  "avgTemperature": "Avg Temperature",
+  "@avgTemperature": {
+    "description": "Average temperature label"
+  },
+  
+  "weather": "Weather",
+  "@weather": {
+    "description": "Weather section title"
+  },
+  
+  "feelsLike": "Feels like",
+  "@feelsLike": {
+    "description": "Feels like temperature label"
+  },
+  
+  "farmLocation": "Farm Location",
+  "@farmLocation": {
+    "description": "Farm location label"
+  },
+  
+  "quickTasks": "Quick Tasks",
+  "@quickTasks": {
+    "description": "Quick tasks section title"
+  },
+  
+  "robot": "Robot",
+  "@robot": {
+    "description": "Robot navigation label"
+  },
+  
+  "ai": "AI",
+  "@ai": {
+    "description": "AI navigation label"
+  },
+  
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings navigation label"
+  },
+  
+  "addSensor": "Add Sensor",
+  "@addSensor": {
+    "description": "Add sensor dialog title"
+  },
+  
+  "sensorName": "Sensor Name",
+  "@sensorName": {
+    "description": "Sensor name field label"
+  },
+  
+  "enterName": "Enter name",
+  "@enterName": {
+    "description": "Enter name validation message"
+  },
+  
+  "temperature": "Temperature",
+  "@temperature": {
+    "description": "Temperature sensor type"
+  },
+  
+  "humidity": "Humidity",
+  "@humidity": {
+    "description": "Humidity sensor type"
+  },
+  
+  "soilMoisture": "Soil Moisture",
+  "@soilMoisture": {
+    "description": "Soil moisture sensor type"
+  },
+  
+  "ph": "pH",
+  "@ph": {
+    "description": "pH sensor type"
+  },
+  
+  "npk": "NPK",
+  "@npk": {
+    "description": "NPK sensor type"
+  },
+  
+  "type": "Type",
+  "@type": {
+    "description": "Type field label"
+  },
+  
+  "location": "Location",
+  "@location": {
+    "description": "Location field label"
+  },
+  
+  "enterLocation": "Enter location",
+  "@enterLocation": {
+    "description": "Enter location validation message"
+  },
+  
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  
+  "sensorAdded": "Sensor added!",
+  "@sensorAdded": {
+    "description": "Sensor added success message"
+  },
+  
+  "failedToAddSensor": "Failed to add sensor",
+  "@failedToAddSensor": {
+    "description": "Failed to add sensor error message"
+  },
+  
+  "add": "Add",
+  "@add": {
+    "description": "Add button text"
+  },
+  
+  "addNewField": "Add New Field",
+  "@addNewField": {
+    "description": "Add new field page title"
+  },
+  
+  "fieldName": "Field Name",
+  "@fieldName": {
+    "description": "Field name label"
+  },
+  
+  "pleaseEnterFieldName": "Please enter field name",
+  "@pleaseEnterFieldName": {
+    "description": "Field name validation message"
+  },
+  
+  "area": "Area",
+  "@area": {
+    "description": "Area label"
+  },
+  
+  "pleaseEnterArea": "Please enter area",
+  "@pleaseEnterArea": {
+    "description": "Area validation message"
+  },
+  
+  "pleaseEnterValidNumber": "Please enter a valid number",
+  "@pleaseEnterValidNumber": {
+    "description": "Valid number validation message"
+  },
+  
+  "areaUnit": "Area Unit",
+  "@areaUnit": {
+    "description": "Area unit label"
+  },
+  
+  "hectares": "Hectares",
+  "@hectares": {
+    "description": "Hectares unit"
+  },
+  
+  "acres": "Acres",
+  "@acres": {
+    "description": "Acres unit"
+  },
+  
+  "squareMeters": "Square Meters",
+  "@squareMeters": {
+    "description": "Square meters unit"
+  },
+  
+  "soilType": "Soil Type",
+  "@soilType": {
+    "description": "Soil type label"
+  },
+  
+  "loamy": "Loamy",
+  "@loamy": {
+    "description": "Loamy soil type"
+  },
+  
+  "clay": "Clay",
+  "@clay": {
+    "description": "Clay soil type"
+  },
+  
+  "sandy": "Sandy",
+  "@sandy": {
+    "description": "Sandy soil type"
+  },
+  
+  "silt": "Silt",
+  "@silt": {
+    "description": "Silt soil type"
+  },
+  
+  "soilPh": "Soil pH",
+  "@soilPh": {
+    "description": "Soil pH label"
+  },
+  
+  "phMustBeBetween0And14": "pH must be between 0 and 14",
+  "@phMustBeBetween0And14": {
+    "description": "pH validation message"
+  },
+  
+  "cropType": "Crop Type",
+  "@cropType": {
+    "description": "Crop type label"
+  },
+  
+  "wheat": "Wheat",
+  "@wheat": {
+    "description": "Wheat crop type"
+  },
+  
+  "rice": "Rice",
+  "@rice": {
+    "description": "Rice crop type"
+  },
+  
+  "corn": "Corn",
+  "@corn": {
+    "description": "Corn crop type"
+  },
+  
+  "soybeans": "Soybeans",
+  "@soybeans": {
+    "description": "Soybeans crop type"
+  },
+  
+  "cotton": "Cotton",
+  "@cotton": {
+    "description": "Cotton crop type"
+  },
+  
+  "notes": "Notes",
+  "@notes": {
+    "description": "Notes label"
+  },
+  
+  "addField": "Add Field",
+  "@addField": {
+    "description": "Add field button text"
+  },
+  
+  "fieldAddedSuccessfully": "Field added successfully!",
+  "@fieldAddedSuccessfully": {
+    "description": "Field added success message"
+  },
+  
+  "errorAddingField": "Error adding field: {error}",
+  "@errorAddingField": {
+    "description": "Error adding field message",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "fieldManagement": "Field Management",
+  "@fieldManagement": {
+    "description": "Field management page title"
+  },
+  
+  "all": "All",
+  "@all": {
+    "description": "All filter option"
+  },
+  
+  "northFarm": "North Farm",
+  "@northFarm": {
+    "description": "North farm location"
+  },
+  
+  "southFarm": "South Farm",
+  "@southFarm": {
+    "description": "South farm location"
+  },
+  
+  "eastFarm": "East Farm",
+  "@eastFarm": {
+    "description": "East farm location"
+  },
+  
+  "ha": "ha",
+  "@ha": {
+    "description": "Hectares abbreviation"
+  },
+  
+  "crop": "Crop",
+  "@crop": {
+    "description": "Crop label"
+  },
+  
+  "moisture": "Moisture",
+  "@moisture": {
+    "description": "Moisture label"
+  },
+  
+  "active": "Active",
+  "@active": {
+    "description": "Active status"
+  },
+  
+  "needsIrrigation": "Needs Irrigation",
+  "@needsIrrigation": {
+    "description": "Needs irrigation status"
+  },
+  
+  "status": "Status",
+  "@status": {
+    "description": "Status label"
+  },
+  
+  "inactive": "Inactive",
+  "@inactive": {
+    "description": "Inactive status"
+  },
+  
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit action"
+  },
+  
+  "irrigation": "Irrigation",
+  "@irrigation": {
+    "description": "Irrigation action"
+  },
+  
+  "fertilizer": "Fertilizer",
+  "@fertilizer": {
+    "description": "Fertilizer action"
+  },
+  
+  "harvest": "Harvest",
+  "@harvest": {
+    "description": "Harvest action"
+  },
+  
+  "noFieldsFound": "No Fields Found",
+  "@noFieldsFound": {
+    "description": "No fields found message"
+  },
+  
+  "addYourFirstField": "Add your first field to get started",
+  "@addYourFirstField": {
+    "description": "Add first field message"
+  },
+  
+  "fieldMap": "Field Map",
+  "@fieldMap": {
+    "description": "Field map title"
+  },
+  
+  "interactiveGpsMapping": "Interactive GPS field mapping will be implemented here.",
+  "@interactiveGpsMapping": {
+    "description": "Interactive GPS mapping description"
+  },
+  
+  "features": "Features:",
+  "@features": {
+    "description": "Features label"
+  },
+  
+  "realTimeGpsTracking": "• Real-time GPS tracking",
+  "@realTimeGpsTracking": {
+    "description": "Real-time GPS tracking feature"
+  },
+  
+  "fieldBoundaryVisualization": "• Field boundary visualization",
+  "@fieldBoundaryVisualization": {
+    "description": "Field boundary visualization feature"
+  },
+  
+  "areaCalculation": "• Area calculation",
+  "@areaCalculation": {
+    "description": "Area calculation feature"
+  },
+  
+  "satelliteImageryOverlay": "• Satellite imagery overlay",
+  "@satelliteImageryOverlay": {
+    "description": "Satellite imagery overlay feature"
+  },
+  
+  "fieldHistoryTracking": "• Field history tracking",
+  "@fieldHistoryTracking": {
+    "description": "Field history tracking feature"
+  },
+  
+  "close": "Close",
+  "@close": {
+    "description": "Close button text"
+  },
+  
+  "editing": "Editing",
+  "@editing": {
+    "description": "Editing action prefix"
+  },
+  
+  "managingIrrigationFor": "Managing irrigation for",
+  "@managingIrrigationFor": {
+    "description": "Managing irrigation prefix"
+  },
+  
+  "managingFertilizerFor": "Managing fertilizer for",
+  "@managingFertilizerFor": {
+    "description": "Managing fertilizer prefix"
+  },
+  
+  "managingHarvestFor": "Managing harvest for",
+  "@managingHarvestFor": {
+    "description": "Managing harvest prefix"
+  },
+  
+  "iotSensors": "IoT Sensors",
+  "@iotSensors": {
+    "description": "IoT sensors page title"
+  },
+  
+  "connectSensorViaBluetooth": "Connect Sensor via Bluetooth",
+  "@connectSensorViaBluetooth": {
+    "description": "Bluetooth connection section title"
+  },
+  
+  "setupInstructions": "Setup Instructions:",
+  "@setupInstructions": {
+    "description": "Setup instructions label"
+  },
+  
+  "makeSureSensorPoweredOn": "Make sure your ESP32/Bluetooth-enabled sensor is powered on and in range.",
+  "@makeSureSensorPoweredOn": {
+    "description": "Sensor power instruction"
+  },
+  
+  "tapToScanAndConnect": "Tap below to scan and connect.",
+  "@tapToScanAndConnect": {
+    "description": "Scan and connect instruction"
+  },
+  
+  "onceConnectedAutoFill": "Once connected, sensor fields will auto-fill.",
+  "@onceConnectedAutoFill": {
+    "description": "Auto-fill instruction"
+  },
+  
+  "scanAndConnectSensor": "Scan & Connect Sensor",
+  "@scanAndConnectSensor": {
+    "description": "Scan and connect button text"
+  },
+  
+  "addManualSensor": "Add Manual Sensor",
+  "@addManualSensor": {
+    "description": "Manual sensor form title"
+  },
+  
+  "esp32SensorDevices": "ESP32 Sensor Devices",
+  "@esp32SensorDevices": {
+    "description": "ESP32 devices dialog title"
+  },
+  
+  "scanningStatus": "Scanning Status:",
+  "@scanningStatus": {
+    "description": "Scanning status label"
+  },
+  
+  "scanningForEsp32Sensors": "Scanning for ESP32 sensors...",
+  "@scanningForEsp32Sensors": {
+    "description": "Scanning in progress message"
+  },
+  
+  "readyToScanForDevices": "Ready to scan for devices",
+  "@readyToScanForDevices": {
+    "description": "Ready to scan message"
+  },
+  
+  "noEsp32DevicesFound": "No ESP32 devices found",
+  "@noEsp32DevicesFound": {
+    "description": "No devices found message"
+  },
+  
+  "makeSureSensorPoweredOnAndInRange": "Make sure your sensor is powered on and in range",
+  "@makeSureSensorPoweredOnAndInRange": {
+    "description": "Device not found instruction"
+  },
+  
+  "availableSensors": "Available Sensors:",
+  "@availableSensors": {
+    "description": "Available sensors label"
+  },
+  
+  "esp32Sensor": "ESP32 Sensor",
+  "@esp32Sensor": {
+    "description": "ESP32 sensor default name"
+  },
+  
+  "signal": "Signal",
+  "@signal": {
+    "description": "Signal strength label"
+  },
+  
+  "connect": "Connect",
+  "@connect": {
+    "description": "Connect button text"
+  },
+  
+  "scanning": "Scanning...",
+  "@scanning": {
+    "description": "Scanning button text"
+  },
+  
+  "scan": "Scan",
+  "@scan": {
+    "description": "Scan button text"
+  },
+  
+  "connecting": "Connecting...",
+  "@connecting": {
+    "description": "Connecting status"
+  },
+  
+  "connectingToDevice": "Connecting to {device}...",
+  "@connectingToDevice": {
+    "description": "Connecting to device message",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "connected": "Connected",
+  "@connected": {
+    "description": "Connected status"
+  },
+  
+  "successfullyConnectedToDevice": "Successfully connected to {device}",
+  "@successfullyConnectedToDevice": {
+    "description": "Successfully connected message",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "sensorDataWillBeReceived": "Sensor data will now be automatically received and displayed.",
+  "@sensorDataWillBeReceived": {
+    "description": "Sensor data received message"
+  },
+  
+  "sensorWillAppearInList": "The sensor will appear in your sensors list with real-time data.",
+  "@sensorWillAppearInList": {
+    "description": "Sensor list appearance message"
+  },
+  
+  "great": "Great!",
+  "@great": {
+    "description": "Great button text"
+  },
+  
+  "failedToConnectToDeviceError": "Failed to connect to {device}",
+  "@failedToConnectToDeviceError": {
+    "description": "Failed to connect error message",
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "connectionError": "Connection error: {error}",
+  "@connectionError": {
+    "description": "Connection error message",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "errorScanning": "Error scanning: {error}",
+  "@errorScanning": {
+    "description": "Error scanning message",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "bleStatus": "BLE Status: {status}",
+  "@bleStatus": {
+    "description": "BLE status message",
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "connected": "Connected",
+  "@connected": {
+    "description": "Connected status"
+  },
+  
+  "disconnected": "Disconnected",
+  "@disconnected": {
+    "description": "Disconnected status"
+  },
+  
+  "disconnect": "Disconnect",
+  "@disconnect": {
+    "description": "Disconnect button text"
+  },
+  
+  "esp32BluetoothSensors": "ESP32 Bluetooth Sensors",
+  "@esp32BluetoothSensors": {
+    "description": "ESP32 sensors section title"
+  },
+  
+  "manageEsp32Sensors": "Manage ESP32 Sensors",
+  "@manageEsp32Sensors": {
+    "description": "Manage sensors button text"
+  },
+  
+  "scanForEsp32Sensors": "Scan for ESP32 Sensors",
+  "@scanForEsp32Sensors": {
+    "description": "Scan sensors button text"
+  },
+  
+  "latestBleSensorData": "Latest BLE Sensor Data:",
+  "@latestBleSensorData": {
+    "description": "Latest sensor data label"
+  },
+  
+  "noSensorsFound": "No sensors found",
+  "@noSensorsFound": {
+    "description": "No sensors found message"
+  },
+  
+  "addSensorsManuallyOrConnect": "Add sensors manually or connect via Bluetooth",
+  "@addSensorsManuallyOrConnect": {
+    "description": "Add sensors instruction"
+  },
+  
+  "analyticsAndReports": "Analytics & Reports",
+  "@analyticsAndReports": {
+    "description": "Analytics and reports page title"
+  },
+  
+  "thisWeek": "This Week",
+  "@thisWeek": {
+    "description": "This week period"
+  },
+  
+  "thisMonth": "This Month",
+  "@thisMonth": {
+    "description": "This month period"
+  },
+  
+  "thisQuarter": "This Quarter",
+  "@thisQuarter": {
+    "description": "This quarter period"
+  },
+  
+  "thisYear": "This Year",
+  "@thisYear": {
+    "description": "This year period"
+  },
+  
+  "lastYear": "Last Year",
+  "@lastYear": {
+    "description": "Last year period"
+  },
+  
+  "allFields": "All Fields",
+  "@allFields": {
+    "description": "All fields option"
+  },
+  
+  "totalRevenue": "Total Revenue",
+  "@totalRevenue": {
+    "description": "Total revenue label"
+  },
+  
+  "netProfit": "Net Profit",
+  "@netProfit": {
+    "description": "Net profit label"
+  },
+  
+  "totalYield": "Total Yield",
+  "@totalYield": {
+    "description": "Total yield label"
+  },
+  
+  "avgYieldPerHa": "Avg Yield/ha",
+  "@avgYieldPerHa": {
+    "description": "Average yield per hectare label"
+  },
+  
+  "yieldTrends": "Yield Trends",
+  "@yieldTrends": {
+    "description": "Yield trends section title"
+  },
+  
+  "interactiveYieldChart": "Interactive Yield Chart",
+  "@interactiveYieldChart": {
+    "description": "Interactive yield chart label"
+  },
+  
+  "wheatRiceCottonTrends": "Wheat, Rice, Cotton trends over 6 months",
+  "@wheatRiceCottonTrends": {
+    "description": "Crop trends description"
+  },
+  
+  "costBreakdown": "Cost Breakdown",
+  "@costBreakdown": {
+    "description": "Cost breakdown section title"
+  },
+  
+  "fertilizer": "Fertilizer",
+  "@fertilizer": {
+    "description": "Fertilizer category"
+  },
+  
+  "irrigation": "Irrigation",
+  "@irrigation": {
+    "description": "Irrigation category"
+  },
+  
+  "pestControl": "Pest Control",
+  "@pestControl": {
+    "description": "Pest control category"
+  },
+  
+  "labor": "Labor",
+  "@labor": {
+    "description": "Labor category"
+  },
+  
+  "equipment": "Equipment",
+  "@equipment": {
+    "description": "Equipment category"
+  },
+  
+  "seeds": "Seeds",
+  "@seeds": {
+    "description": "Seeds category"
+  },
+  
+  "other": "Other",
+  "@other": {
+    "description": "Other category"
+  },
+  
+  "fieldPerformance": "Field Performance",
+  "@fieldPerformance": {
+    "description": "Field performance section title"
+  },
+  
+  "excellent": "Excellent",
+  "@excellent": {
+    "description": "Excellent status"
+  },
+  
+  "good": "Good",
+  "@good": {
+    "description": "Good status"
+  },
+  
+  "average": "Average",
+  "@average": {
+    "description": "Average status"
+  },
+  
+  "area": "Area",
+  "@area": {
+    "description": "Area label"
+  },
+  
+  "yield": "Yield",
+  "@yield": {
+    "description": "Yield label"
+  },
+  
+  "revenue": "Revenue",
+  "@revenue": {
+    "description": "Revenue label"
+  },
+  
+  "profit": "Profit",
+  "@profit": {
+    "description": "Profit label"
+  },
+  
+  "roiAnalysis": "ROI Analysis",
+  "@roiAnalysis": {
+    "description": "ROI analysis section title"
+  },
+  
+  "overallRoi": "Overall ROI",
+  "@overallRoi": {
+    "description": "Overall ROI label"
+  },
+  
+  "bestField": "Best Field",
+  "@bestField": {
+    "description": "Best field label"
+  },
+  
+  "avgCostPerHa": "Avg Cost/ha",
+  "@avgCostPerHa": {
+    "description": "Average cost per hectare label"
+  },
+  
+  "profitPerHa": "Profit/ha",
+  "@profitPerHa": {
+    "description": "Profit per hectare label"
+  },
+  
+  "keyTrends": "Key Trends",
+  "@keyTrends": {
+    "description": "Key trends section title"
+  },
+  
+  "yieldPerHectareIncreased": "Yield per hectare increased by 12.5%",
+  "@yieldPerHectareIncreased": {
+    "description": "Yield increase trend"
+  },
+  
+  "fertilizerCostsReduced": "Fertilizer costs reduced by 8.3%",
+  "@fertilizerCostsReduced": {
+    "description": "Fertilizer cost reduction trend"
+  },
+  
+  "waterUsageOptimized": "Water usage optimized by 15.2%",
+  "@waterUsageOptimized": {
+    "description": "Water usage optimization trend"
+  },
+  
+  "laborEfficiencyImproved": "Labor efficiency improved by 10.7%",
+  "@laborEfficiencyImproved": {
+    "description": "Labor efficiency improvement trend"
+  },
+  
+  "exportReport": "Export Report",
+  "@exportReport": {
+    "description": "Export report dialog title"
+  },
+  
+  "exportAsPdf": "Export as PDF",
+  "@exportAsPdf": {
+    "description": "Export as PDF option"
+  },
+  
+  "exportAsExcel": "Export as Excel",
+  "@exportAsExcel": {
+    "description": "Export as Excel option"
+  },
+  
+  "sharingAnalyticsReport": "Sharing analytics report...",
+  "@sharingAnalyticsReport": {
+    "description": "Sharing report message"
+  },
+  
+  "generatingPdfReport": "Generating PDF report...",
+  "@generatingPdfReport": {
+    "description": "Generating PDF report message"
+  },
+  
+  "generatingExcelReport": "Generating Excel report...",
+  "@generatingExcelReport": {
+    "description": "Generating Excel report message"
+  },
+  
+  "aiInsights": "AI Insights",
+  "@aiInsights": {
+    "description": "AI insights title"
+  },
+  
+  "selectImageSource": "Select Image Source",
+  "@selectImageSource": {
+    "description": "Image source selection dialog title"
+  },
+  
+  "camera": "Camera",
+  "@camera": {
+    "description": "Camera option"
+  },
+  
+  "gallery": "Gallery",
+  "@gallery": {
+    "description": "Gallery option"
+  },
+  
+  "plantDiseaseDetection": "Plant Disease Detection",
+  "@plantDiseaseDetection": {
+    "description": "Plant disease detection section title"
+  },
+  
+  "analyzePlantHealthUsingAi": "Analyze plant health using AI-powered image recognition",
+  "@analyzePlantHealthUsingAi": {
+    "description": "Plant health analysis description"
+  },
+  
+  "analyzing": "Analyzing...",
+  "@analyzing": {
+    "description": "Analyzing status"
+  },
+  
+  "analyzePlant": "Analyze Plant",
+  "@analyzePlant": {
+    "description": "Analyze plant button text"
+  },
+  
+  "analyze": "Analyze",
+  "@analyze": {
+    "description": "Analyze button text"
+  },
+  
+  "errorPickingImage": "Error picking image: {error}",
+  "@errorPickingImage": {
+    "description": "Error picking image message",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "errorAnalyzingImage": "Error analyzing image: {error}",
+  "@errorAnalyzingImage": {
+    "description": "Error analyzing image message",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "aiRecommendations": "AI Recommendations",
+  "@aiRecommendations": {
+    "description": "AI recommendations section title"
+  },
+  
+  "optimizeIrrigationSchedule": "Optimize Irrigation Schedule",
+  "@optimizeIrrigationSchedule": {
+    "description": "Irrigation optimization recommendation"
+  },
+  
+  "basedOnWeatherForecastReduceIrrigation": "Based on weather forecast, reduce irrigation frequency by 20% this week.",
+  "@basedOnWeatherForecastReduceIrrigation": {
+    "description": "Irrigation recommendation description"
+  },
+  
+  "applyNitrogenFertilizer": "Apply Nitrogen Fertilizer",
+  "@applyNitrogenFertilizer": {
+    "description": "Nitrogen fertilizer recommendation"
+  },
+  
+  "soilAnalysisShowsNitrogenDeficiency": "Soil analysis shows nitrogen deficiency. Apply 50kg/ha of urea.",
+  "@soilAnalysisShowsNitrogenDeficiency": {
+    "description": "Nitrogen deficiency recommendation description"
+  },
+  
+  "monitorForAphids": "Monitor for Aphids",
+  "@monitorForAphids": {
+    "description": "Aphid monitoring recommendation"
+  },
+  
+  "weatherConditionsFavorAphidDevelopment": "Weather conditions favor aphid development. Check crops regularly.",
+  "@weatherConditionsFavorAphidDevelopment": {
+    "description": "Aphid monitoring recommendation description"
+  },
+  
+  "recentDiseaseAnalysis": "Recent Disease Analysis",
+  "@recentDiseaseAnalysis": {
+    "description": "Recent disease analysis section title"
+  },
+  
+  "severity": "Severity",
+  "@severity": {
+    "description": "Severity label"
+  },
+  
+  "unknownTime": "Unknown time",
+  "@unknownTime": {
+    "description": "Unknown time text"
+  },
+  
+  "high": "High",
+  "@high": {
+    "description": "High priority/severity"
+  },
+  
+  "medium": "Medium",
+  "@medium": {
+    "description": "Medium priority/severity"
+  },
+  
+  "low": "Low",
+  "@low": {
+    "description": "Low priority/severity"
+  },
+  
+  "unknown": "Unknown",
+  "@unknown": {
+    "description": "Unknown status"
+  },
+  
+  "english": "English",
+  "@english": {
+    "description": "English language name"
+  },
+  
+  "hindi": "Hindi",
+  "@hindi": {
+    "description": "Hindi language name"
+  },
+  
+  "marathi": "Marathi",
+  "@marathi": {
+    "description": "Marathi language name"
+  },
+  
+  "language": "Language",
+  "@language": {
+    "description": "Language selection label"
+  },
+  
+  "loadSampleData": "Load Sample Data",
+  "@loadSampleData": {
+    "description": "Load sample data button"
+  },
+  
+  "errorLoadingDashboard": "Error Loading Dashboard",
+  "@errorLoadingDashboard": {
+    "description": "Dashboard loading error message"
+  },
+  
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  
+  "welcomeBack": "Welcome Back",
+  "@welcomeBack": {
+    "description": "Welcome back message"
+  },
+  
+  "noSensorsFound": "No Sensors Found",
+  "@noSensorsFound": {
+    "description": "No sensors found message"
+  },
+  
+  "addYourFirstSensor": "Add your first sensor to start monitoring",
+  "@addYourFirstSensor": {
+    "description": "Add first sensor instruction"
+  },
+  
+  "addSensor": "Add Sensor",
+  "@addSensor": {
+    "description": "Add sensor button text"
+  },
+  
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings navigation label"
+  },
+  
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile section title"
+  },
+  
+  "manageYourAccountSettings": "Manage your account settings",
+  "@manageYourAccountSettings": {
+    "description": "Profile section description"
+  },
+  
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications section title"
+  },
+  
+  "configureNotificationPreferences": "Configure notification preferences",
+  "@configureNotificationPreferences": {
+    "description": "Notifications section description"
+  },
+  
+  "security": "Security",
+  "@security": {
+    "description": "Security section title"
+  },
+  
+  "passwordAndSecuritySettings": "Password and security settings",
+  "@passwordAndSecuritySettings": {
+    "description": "Security section description"
+  },
+  
+  "helpSupport": "Help & Support",
+  "@helpSupport": {
+    "description": "Help and support section title"
+  },
+  
+  "getHelpAndContactSupport": "Get help and contact support",
+  "@getHelpAndContactSupport": {
+    "description": "Help and support section description"
+  },
+  
+  "about": "About",
+  "@about": {
+    "description": "About section title"
+  },
+  
+  "appVersionAndInformation": "App version and information",
+  "@appVersionAndInformation": {
+    "description": "About section description"
+  },
+  
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout button text"
+  },
+  
+  "goodMorning": "Good Morning",
+  "@goodMorning": {
+    "description": "Good morning greeting"
+  },
+  
+  "goodAfternoon": "Good Afternoon",
+  "@goodAfternoon": {
+    "description": "Good afternoon greeting"
+  },
+  
+  "goodEvening": "Good Evening",
+  "@goodEvening": {
+    "description": "Good evening greeting"
+  },
+  
+  "online": "Online",
+  "@online": {
+    "description": "Online status"
+  },
+  
+  "offline": "Offline",
+  "@offline": {
+    "description": "Offline status"
+  },
+  
+  "maintenance": "Maintenance",
+  "@maintenance": {
+    "description": "Maintenance status"
+  },
+  
+  "temperature": "Temperature",
+  "@temperature": {
+    "description": "Temperature sensor type"
+  },
+  
+  "humidity": "Humidity",
+  "@humidity": {
+    "description": "Humidity sensor type"
+  },
+  
+  "soilMoisture": "Soil Moisture",
+  "@soilMoisture": {
+    "description": "Soil moisture sensor type"
+  },
+  
+  "ph": "pH",
+  "@ph": {
+    "description": "pH sensor type"
+  },
+  
+  "npk": "NPK",
+  "@npk": {
+    "description": "NPK sensor type"
+  },
+  
+  "sensorName": "Sensor Name",
+  "@sensorName": {
+    "description": "Sensor name field label"
+  },
+  
+  "enterName": "Enter name",
+  "@enterName": {
+    "description": "Enter name validation message"
+  },
+  
+  "type": "Type",
+  "@type": {
+    "description": "Type field label"
+  },
+  
+  "location": "Location",
+  "@location": {
+    "description": "Location field label"
+  },
+  
+  "enterLocation": "Enter location",
+  "@enterLocation": {
+    "description": "Enter location validation message"
+  },
+  
+  "sensorAdded": "Sensor added!",
+  "@sensorAdded": {
+    "description": "Sensor added success message"
+  },
+  
+  "failedToAddSensor": "Failed to add sensor",
+  "@failedToAddSensor": {
+    "description": "Sensor add failure message"
+  },
+  
+  "add": "Add",
+  "@add": {
+    "description": "Add button text"
+  },
+  
+  "comprehensiveFarmManagement": "A comprehensive farm management application for precision agriculture.",
+  "@comprehensiveFarmManagement": {
+    "description": "About app description"
+  },
+  
+  "securitySettingsComingSoon": "Security settings coming soon!",
+  "@securitySettingsComingSoon": {
+    "description": "Security settings coming soon message"
+  },
+  
+  "helpAndSupportComingSoon": "Help and support coming soon!",
+  "@helpAndSupportComingSoon": {
+    "description": "Help and support coming soon message"
+  },
+  
+  "selectImageSource": "Select Image Source",
+  "@selectImageSource": {
+    "description": "Image source selection dialog title"
+  },
+  
+  "camera": "Camera",
+  "@camera": {
+    "description": "Camera option for image source"
+  },
+  
+  "gallery": "Gallery",
+  "@gallery": {
+    "description": "Gallery option for image source"
+  },
+  
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  
+  "plantDiseaseDetection": "🌱 Plant Disease Detection",
+  "@plantDiseaseDetection": {
+    "description": "Plant disease detection section title"
+  },
+  
+  "analyzePlantHealthUsingAi": "Upload a photo of your plant leaves to detect diseases and get treatment recommendations.",
+  "@analyzePlantHealthUsingAi": {
+    "description": "Plant disease detection description"
+  },
+  
+  "analyzing": "Analyzing...",
+  "@analyzing": {
+    "description": "Analyzing status text"
+  },
+  
+  "analyzePlant": "Analyze Plant",
+  "@analyzePlant": {
+    "description": "Analyze plant button text"
+  },
+  
+  "analyze": "Analyze",
+  "@analyze": {
+    "description": "Analyze button text"
+  },
+  
+  "errorPickingImage": "Error picking image: {error}",
+  "@errorPickingImage": {
+    "description": "Error picking image message",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "errorAnalyzingImage": "Error analyzing image: {error}",
+  "@errorAnalyzingImage": {
+    "description": "Error analyzing image message",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "aiRecommendations": "AI Recommendations",
+  "@aiRecommendations": {
+    "description": "AI recommendations section title"
+  },
+  
+  "optimizeIrrigationSchedule": "Optimize Irrigation Schedule",
+  "@optimizeIrrigationSchedule": {
+    "description": "Irrigation optimization recommendation"
+  },
+  
+  "basedOnWeatherForecastReduceIrrigation": "Based on weather forecast, reduce irrigation frequency by 20% this week.",
+  "@basedOnWeatherForecastReduceIrrigation": {
+    "description": "Irrigation recommendation description"
+  },
+  
+  "applyNitrogenFertilizer": "Apply Nitrogen Fertilizer",
+  "@applyNitrogenFertilizer": {
+    "description": "Nitrogen fertilizer recommendation"
+  },
+  
+  "soilAnalysisShowsNitrogenDeficiency": "Soil analysis shows nitrogen deficiency. Apply 50kg/ha of urea.",
+  "@soilAnalysisShowsNitrogenDeficiency": {
+    "description": "Nitrogen deficiency recommendation description"
+  },
+  
+  "monitorForAphids": "Monitor for Aphids",
+  "@monitorForAphids": {
+    "description": "Aphid monitoring recommendation"
+  },
+  
+  "weatherConditionsFavorAphidDevelopment": "Weather conditions favor aphid development. Check crops regularly.",
+  "@weatherConditionsFavorAphidDevelopment": {
+    "description": "Aphid monitoring recommendation description"
+  },
+  
+  "recentDiseaseAnalysis": "Recent Disease Analysis",
+  "@recentDiseaseAnalysis": {
+    "description": "Recent disease analysis section title"
+  },
+  
+  "severity": "Severity",
+  "@severity": {
+    "description": "Severity label"
+  },
+  
+  "unknownTime": "Unknown time",
+  "@unknownTime": {
+    "description": "Unknown time text"
+  },
+  
+  "high": "High",
+  "@high": {
+    "description": "High priority/severity"
+  },
+  
+  "medium": "Medium",
+  "@medium": {
+    "description": "Medium priority/severity"
+  },
+  
+  "low": "Low",
+  "@low": {
+    "description": "Low priority/severity"
+  },
+  
+  "unknown": "Unknown",
+  "@unknown": {
+    "description": "Unknown status"
+  },
+  
+  "takePhoto": "Take Photo",
+  "@takePhoto": {
+    "description": "Take photo button text"
+  },
+  
+  "changePhoto": "Change Photo",
+  "@changePhoto": {
+    "description": "Change photo button text"
+  },
+  
+  "adminDashboard": "Admin Dashboard",
+  "@adminDashboard": {
+    "description": "Admin dashboard title"
+  },
+  
+  "adminPanel": "Admin Panel",
+  "@adminPanel": {
+    "description": "Admin panel title"
+  },
+  
+  "dashboardOverview": "Dashboard Overview",
+  "@dashboardOverview": {
+    "description": "Dashboard overview menu item"
+  },
+  
+  "farmerManagement": "Farmer Management",
+  "@farmerManagement": {
+    "description": "Farmer management menu item"
+  },
+  
+  "agronomistManagement": "Agronomist Management",
+  "@agronomistManagement": {
+    "description": "Agronomist management menu item"
+  },
+  
+  "cropManagement": "Crop Management",
+  "@cropManagement": {
+    "description": "Crop management menu item"
+  },
+  
+  "soilHealth": "Soil Health",
+  "@soilHealth": {
+    "description": "Soil health menu item"
+  },
+  
+  "irrigation": "Irrigation",
+  "@irrigation": {
+    "description": "Irrigation menu item"
+  },
+  
+  "pestControl": "Pest Control",
+  "@pestControl": {
+    "description": "Pest control menu item"
+  },
+  
+  "researchProjects": "Research Projects",
+  "@researchProjects": {
+    "description": "Research projects menu item"
+  },
+  
+  "advisorySystem": "Advisory System",
+  "@advisorySystem": {
+    "description": "Advisory system menu item"
+  },
+  
+  "taskManagement": "Task Management",
+  "@taskManagement": {
+    "description": "Task management menu item"
+  },
+  
+  "alerts": "Alerts",
+  "@alerts": {
+    "description": "Alerts menu item"
+  },
+  
+  "analytics": "Analytics",
+  "@analytics": {
+    "description": "Analytics menu item"
+  },
+  
+  "userManagement": "User Management",
+  "@userManagement": {
+    "description": "User management menu item"
+  },
+  
+  "systemSettings": "System Settings",
+  "@systemSettings": {
+    "description": "System settings menu item"
+  },
+  
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout menu item"
+  },
+  
+  "farmers": "Farmers",
+  "@farmers": {
+    "description": "Farmers navigation label"
+  },
+  
+  "agronomists": "Agronomists",
+  "@agronomists": {
+    "description": "Agronomists navigation label"
+  },
+  
+  "aiRecommendations": "AI Recommendations",
+  "@aiRecommendations": {
+    "description": "AI recommendations navigation label"
+  },
+  
+  "chatbot": "Chatbot",
+  "@chatbot": {
+    "description": "Chatbot navigation label"
+  },
+  
+  "adminAiInsights": "Admin AI Insights",
+  "@adminAiInsights": {
+    "description": "Admin AI insights title"
+  },
+  
+  "viewAll": "View All",
+  "@viewAll": {
+    "description": "View all button text"
+  },
+  
+  "noResearchProjectsYet": "No research projects yet",
+  "@noResearchProjectsYet": {
+    "description": "No research projects message"
+  },
+  
+  "addProject": "Add Project",
+  "@addProject": {
+    "description": "Add project button text"
+  },
+  
+  "untitledProject": "Untitled Project",
+  "@untitledProject": {
+    "description": "Untitled project fallback"
+  },
+  
+  "unknown": "Unknown",
+  "@unknown": {
+    "description": "Unknown status"
+  },
+  
+  "general": "General",
+  "@general": {
+    "description": "General category"
+  },
+  
+  "active": "Active",
+  "@active": {
+    "description": "Active status"
+  },
+  
+  "completed": "Completed",
+  "@completed": {
+    "description": "Completed status"
+  },
+  
+  "onHold": "On Hold",
+  "@onHold": {
+    "description": "On hold status"
+  },
+  
+  "planning": "Planning",
+  "@planning": {
+    "description": "Planning status"
+  },
+  
+  "inProgress": "In Progress",
+  "@inProgress": {
+    "description": "In progress status"
+  },
+  
+  "review": "Review",
+  "@review": {
+    "description": "Review status"
+  },
+  
+  "published": "Published",
+  "@published": {
+    "description": "Published status"
+  },
+  
+  "archived": "Archived",
+  "@archived": {
+    "description": "Archived status"
+  },
+  
+  "cancelled": "Cancelled",
+  "@cancelled": {
+    "description": "Cancelled status"
+  },
+  
+  "delayed": "Delayed",
+  "@delayed": {
+    "description": "Delayed status"
+  },
+  
+  "managementSections": "Management Sections",
+  "@managementSections": {
+    "description": "Management sections title"
+  },
+  
+  "manageFarmerAccountsAndProfiles": "Manage farmer accounts and profiles",
+  "@manageFarmerAccountsAndProfiles": {
+    "description": "Farmer management description"
+  },
+  
+  "manageAgronomistAccountsAndProfiles": "Manage agronomist accounts and profiles",
+  "@manageAgronomistAccountsAndProfiles": {
+    "description": "Agronomist management description"
+  },
+  
+  "monitorAndManageCropData": "Monitor and manage crop data",
+  "@monitorAndManageCropData": {
+    "description": "Crop management description"
+  },
+  
+  "trackSoilHealthAndTesting": "Track soil health and testing",
+  "@trackSoilHealthAndTesting": {
+    "description": "Soil health description"
+  },
+  
+  "manageIrrigationSystems": "Manage irrigation systems",
+  "@manageIrrigationSystems": {
+    "description": "Irrigation description"
+  },
+  
+  "monitorPestAndDiseaseAlerts": "Monitor pest and disease alerts",
+  "@monitorPestAndDiseaseAlerts": {
+    "description": "Pest control description"
+  },
+  
+  "manageAdvisoryMessages": "Manage advisory messages",
+  "@manageAdvisoryMessages": {
+    "description": "Advisory system description"
+  },
+  
+  "assignAndTrackTasks": "Assign and track tasks",
+  "@assignAndTrackTasks": {
+    "description": "Task management description"
+  },
+  
+  "systemAlertsAndNotifications": "System alerts and notifications",
+  "@systemAlertsAndNotifications": {
+    "description": "Alerts description"
+  },
+  
+  "manageUserAccountsAndRoles": "Manage user accounts and roles",
+  "@manageUserAccountsAndRoles": {
+    "description": "User management description"
+  },
+  
+  "configureSystemSettings": "Configure system settings",
+  "@configureSystemSettings": {
+    "description": "System settings description"
+  },
+  
+  "userDataOverview": "User Data Overview",
+  "@userDataOverview": {
+    "description": "User data overview title"
+  },
+  
+  "farmerData": "Farmer Data",
+  "@farmerData": {
+    "description": "Farmer data title"
+  },
+  
+  "noFarmersRegistered": "No farmers registered",
+  "@noFarmersRegistered": {
+    "description": "No farmers registered message"
+  },
+  
+  "unknownFarmer": "Unknown Farmer",
+  "@unknownFarmer": {
+    "description": "Unknown farmer fallback"
+  },
+  
+  "noEmail": "No email",
+  "@noEmail": {
+    "description": "No email fallback"
+  },
+  
+  "agronomistData": "Agronomist Data",
+  "@agronomistData": {
+    "description": "Agronomist data title"
+  },
+  
+  "noAgronomistsRegistered": "No agronomists registered",
+  "@noAgronomistsRegistered": {
+    "description": "No agronomists registered message"
+  },
+  
+  "unknownAgronomist": "Unknown Agronomist",
+  "@unknownAgronomist": {
+    "description": "Unknown agronomist fallback"
+  },
+  
+  "weatherMonitoring": "Weather Monitoring",
+  "@weatherMonitoring": {
+    "description": "Weather monitoring title"
+  },
+  
+  "currentWeather": "Current Weather",
+  "@currentWeather": {
+    "description": "Current weather title"
+  },
+  
+  "partlyCloudy": "Partly Cloudy",
+  "@partlyCloudy": {
+    "description": "Partly cloudy weather"
+  },
+  
+  "humidity": "Humidity",
+  "@humidity": {
+    "description": "Humidity label"
+  },
+  
+  "wind": "Wind",
+  "@wind": {
+    "description": "Wind label"
+  },
+  
+  "pressure": "Pressure",
+  "@pressure": {
+    "description": "Pressure label"
+  },
+  
+  "viewDetails": "View Details",
+  "@viewDetails": {
+    "description": "View details button text"
+  },
+  
+  "agriculturalAlerts": "Agricultural Alerts",
+  "@agriculturalAlerts": {
+    "description": "Agricultural alerts title"
+  },
+  
+  "frostWarning": "Frost Warning",
+  "@frostWarning": {
+    "description": "Frost warning alert"
+  },
+  
+  "high": "High",
+  "@high": {
+    "description": "High priority/severity"
+  }
+} 

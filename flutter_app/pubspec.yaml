@@ -1,0 +1,109 @@
+name: precision_agri_farm
+description: "Precision Agriculture Farm Management App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI Components
+  cupertino_icons: ^1.0.2
+  
+  # State Management
+  provider: ^6.1.2
+  
+  # Navigation
+  go_router: ^13.2.0
+  
+  # HTTP & API
+  http: ^1.1.0
+  dio: ^5.4.0
+  
+  # AI Chatbot
+  openai_dart: ^0.3.0
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  
+  # Charts & Analytics
+  fl_chart: ^0.66.0
+  
+  # Date & Time
+  intl: ^0.20.2
+  
+  # Localization
+  flutter_localizations:
+    sdk: flutter
+  flutter_blue_plus: ^1.31.15
+  network_info_plus: ^4.1.0
+  
+  # Image & Icons
+  flutter_svg: ^2.0.10+1
+  image_picker: ^1.0.7
+  
+  # Permissions
+  permission_handler: ^11.3.0
+  
+  # Location
+  geolocator: ^11.0.0
+  
+  # Device Info
+  device_info_plus: ^9.1.2
+  
+  # Connectivity
+  connectivity_plus: ^5.0.2
+  
+  # Firebase
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+  firebase_storage: ^12.3.8
+  firebase_messaging: ^15.1.3
+  firebase_analytics: ^11.6.0
+  firebase_database: ^11.3.10
+  firebase_app_check: ^0.3.2+10
+  image: ^4.3.0
+  pdf: ^3.10.7
+  
+  # Weather API
+  weather: ^3.1.1
+  
+  # PDF Generation
+  path_provider: ^2.1.2
+  
+  # Excel Export
+  excel: ^2.1.0
+  
+  # File Sharing
+  share_plus: ^7.2.1
+  
+  # Maps and GPS
+  google_maps_flutter: ^2.5.3
+  flutter_polyline_points: ^2.0.0
+  
+  # Enhanced Sensor Support
+  sensors_plus: ^4.0.2
+  
+  # TFLite for real-time disease detection (TEMPORARILY DISABLED)
+  # tflite_flutter: ^0.9.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/
+    # - assets/labels.txt
+    # - assets/disease-classification.tflite
+  
+  # Localization
+  generate: true
